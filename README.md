@@ -4,10 +4,14 @@
 
 ## 直接下载
 
-[`v3-完整版/发布/单词记忆助手.exe`](v3-完整版/发布/单词记忆助手.exe) —— 免安装，双击运行。
+[**单词记忆助手 v3.0**](https://github.com/lin1126-alt/word-memory-assistant/releases/latest)
+—— 免安装，双击运行。
+
+直链：
+https://github.com/lin1126-alt/word-memory-assistant/releases/download/v3.0/WordMemoryAssistant-v3.0.exe
 
 > 首次启动 2–4 秒（单文件自解压）。学习数据保存在 exe 同级的 `data/` 目录，
-> 换电脑时把整个 `发布` 文件夹一起拷走，进度就跟着走。
+> 换电脑时把整个文件夹一起拷走，进度就跟着走。
 
 ## 功能
 
