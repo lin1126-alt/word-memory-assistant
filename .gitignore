@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+_build/
+
+# 打包产物（源码可复现，不纳入版本库）
+*.exe
+*.ico.bak
+
+# 本地数据与用户进度
+data/
+**/data/
+
+# 本地工作记录
+.workbuddy/
+
+# 临时脚本与截图
+_*.py
+*.bmp
+*.tmp
+
+# 第三方词库（版权原因不纳入）
+1523620217431_CET4luan_1/
